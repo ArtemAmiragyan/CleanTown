@@ -1,0 +1,7 @@
+.idea/
+/bin/
+*.exe
+*.test
+*.out
+.env
+tmp/
